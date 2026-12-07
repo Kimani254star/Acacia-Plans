@@ -1,6 +1,6 @@
 /* Acacia Plans - works offline: the app files and the libraries it loads from CDNs are saved on first visit.
    Supabase (your data) is never cached here. Pages are fetched fresh when online and served from the saved copy when offline. */
-var V = 'acx-plans-v2';
+var V = 'acx-plans-v3';
 var LOCAL = ["./", "acacia-actions.js", "acacia-appearance.js", "acacia-bell.js", "acacia-dash.css", "acacia-dash.js", "acacia-help.js", "acacia-plans-nav.js", "acacia-signout.js", "acacia-support.js", "acacia-theme.js", "acacia-whatsnew.js", "acaciabooks-logo.png", "apple-touch-icon.png", "favicon-32.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "index.html", "script.js", "style.css", "manifest.webmanifest"];
 var CDN = ["https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js", "https://cdn.tailwindcss.com", "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap", "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css", "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"];
 var CDN_HOSTS = ['cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'cdn.tailwindcss.com', 'cdn.quilljs.com', 'fonts.googleapis.com', 'fonts.gstatic.com', 'unpkg.com'];
